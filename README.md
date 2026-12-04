@@ -31,3 +31,5 @@ Open `index.html` in a browser. Chart.js is loaded from jsDelivr, so an internet
 2. Create a MergeTree table and partition by pickup date.
 3. Replace the sample JavaScript arrays with an API backed by ClickHouse.
 4. Add authentication, query caching, and scheduled data-quality checks.
+
+<!-- deployment trigger -->
